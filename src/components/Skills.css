@@ -1,0 +1,110 @@
+.skills {
+  padding: var(--space-6xl) var(--padding-x);
+  background: var(--color-bg);
+}
+
+.skills__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.skills__heading {
+  margin-bottom: var(--space-5xl);
+}
+
+.skills__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-top: var(--space-lg);
+}
+
+.skills__title--gradient {
+  color: var(--color-accent);
+}
+
+.skills__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5xl);
+}
+
+.skills__subtitle {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--color-text-tertiary);
+  margin-bottom: var(--space-2xl);
+}
+
+/* Mastery Grid */
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-md);
+}
+
+.skill-pill {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: var(--space-lg) var(--space-xl);
+  border-radius: var(--radius-lg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all var(--transition-medium);
+}
+
+.skill-pill:hover {
+  background: var(--color-surface-hover);
+  border-color: var(--color-accent);
+  transform: translateX(5px);
+}
+
+.skill-pill__name {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.skill-pill__category {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-tertiary);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+}
+
+/* Tools */
+.skills__tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.tool-tag {
+  padding: var(--space-sm) var(--space-xl);
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.tool-tag:hover {
+  background: var(--color-accent);
+  color: var(--color-bg);
+  border-color: var(--color-accent);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .skills__grid {
+    grid-template-columns: 1fr;
+  }
+}

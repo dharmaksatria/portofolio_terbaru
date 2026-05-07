@@ -1,0 +1,156 @@
+.footer {
+  position: relative;
+  padding: var(--space-4xl) var(--padding-x) 0;
+  overflow: hidden;
+}
+
+.footer__container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.footer__top {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4xl);
+  margin-bottom: var(--space-3xl);
+}
+
+.footer__brand {
+  max-width: 350px;
+}
+
+.footer__logo {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: var(--space-lg);
+}
+
+.footer__logo-accent {
+  color: var(--color-accent);
+}
+
+.footer__logo-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--color-accent);
+  border-radius: 50%;
+  margin-left: 3px;
+}
+
+.footer__tagline {
+  font-size: 0.95rem;
+  color: var(--color-text-tertiary);
+  line-height: 1.7;
+}
+
+.footer__links {
+  display: flex;
+  gap: var(--space-4xl);
+}
+
+.footer__link-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.footer__link-title {
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-sm);
+}
+
+.footer__link {
+  font-size: 0.9rem;
+  color: var(--color-text-tertiary);
+  transition: all var(--transition-fast);
+}
+
+.footer__link:hover {
+  color: var(--color-accent);
+  transform: translateX(5px);
+}
+
+.footer__divider {
+  width: 100%;
+  height: 1px;
+  background: var(--color-border);
+  margin-bottom: var(--space-xl);
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: var(--space-xl);
+}
+
+.footer__copy {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.footer__credit {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.footer__heart {
+  color: var(--color-accent-tertiary);
+  animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+/* Marquee */
+.footer__marquee {
+  overflow: hidden;
+  padding: var(--space-xl) 0;
+  opacity: 0.04;
+}
+
+.footer__marquee-track {
+  display: flex;
+  white-space: nowrap;
+  animation: marquee 20s linear infinite;
+}
+
+.footer__marquee-text {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 10vw, 8rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .footer__top {
+    flex-direction: column;
+    gap: var(--space-2xl);
+  }
+
+  .footer__links {
+    gap: var(--space-2xl);
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    gap: var(--space-md);
+    text-align: center;
+  }
+}
